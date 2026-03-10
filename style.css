@@ -1,0 +1,48 @@
+*{
+    padding: 0;
+    margin: 0;
+    /* background-color: #1a1a1a; Mudar a cor do fundo */
+}
+
+body{
+    background-image:url("./assets/Frieren\ e\ Himmel.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+ display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+}
+#conteudo{
+text-decoration: none; /*Remove o sublinhado */
+font-size: 20px; /* Tamanho da font*/
+color: #ffffff; /*Mudar a cor da font*/
+padding: 20px;
+display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+}
+
+li{
+    list-style: none; /* Remover formartação da lista*/
+}
+
+.btn{
+    background-color: rgb(131, 236, 255);
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 10px;
+}
+
+ul{
+    display: flex; /*Indica a prpriedade FlexBox*/
+    flex-direction: row; /*Colocar os elementos na horizontal ou na vertical*/
+}
+
+.caixa-estrutura{
+width: 145px;
+height: 40px;
+border: none;
+font-size: 19px;
+margin: 25px;
+}
